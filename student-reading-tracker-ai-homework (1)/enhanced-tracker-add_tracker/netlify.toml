@@ -1,0 +1,7 @@
+[build]
+  base = "client"
+  command = "npm run build"
+  publish = "build"
+
+# The React app uses the Express API. Deploy the server separately and set
+# REACT_APP_API_BASE_URL to its public API base URL (ending in /api).
